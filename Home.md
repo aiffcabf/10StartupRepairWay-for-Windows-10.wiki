@@ -18,7 +18,7 @@ Now install a new Windows 10 to sdb4 and check if it can be booted after first c
 Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite that of sdb3. The GParted to delete sdb4 (your foo Windows)
 
 # Problem 2
-## Overwritten GPT partition table but symmetric backup GPT partition table ok
+## Overwritten Guid Partition Table but symmetric backup GPT (Secondary GPT) ok
 How do I backup /dev/sda GPT partition table to a file?
 
 To save partition data to a backup file called /root/sda_partition_table_12_30_2015, run:
