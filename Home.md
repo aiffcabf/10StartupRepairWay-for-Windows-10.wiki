@@ -8,4 +8,4 @@ To check this u'll use a live operating system with GParted  e.g. Ubuntu
 Once you booted into Ubuntu, unmount all partitions external to the drive you booted Ubuntu from and run GParted. If you see your Windows OS partition in ntfs filesystem and are able to mount it ok. Even if u are not able to mount it but GParted says in Information that it's due to Windows is hibernated or similar is ok too. OK to next step
 
 # Drive remap
-Resize your ntfs Windows partition to free at least 10 GB and create a new ntfs partition
+Resize your ntfs Windows partition to free at least 10 GB and create a new ntfs partition. In my case Win10 original is on sdb3 and this new partition is sdb4. At your own risk u could also delete sdb1 and sdb2 that in my case are damaged ("ESP" and "Microsoft Reserved").
