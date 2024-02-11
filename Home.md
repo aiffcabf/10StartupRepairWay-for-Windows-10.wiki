@@ -9,3 +9,10 @@ Once you booted into Ubuntu, unmount all partitions external to the drive you bo
 
 # Drive remap
 Resize your ntfs Windows partition to free at least 10 GB and create a new ntfs partition. In my case Win10 original is on sdb3 and this new partition is sdb4. At your own risk u could also delete sdb1 and sdb2 that in my case are damaged ("ESP" and "Microsoft Reserved").
+
+Now install a new Windows 10 to sdb4 and check if it can be booted after first configuration.
+
+# sfdisk
+Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite that of sdb3. The GParted to delete sdb4 (your foo Windows)
+
+# THE END
