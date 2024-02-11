@@ -22,12 +22,12 @@ Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite 
 How do I backup /dev/sda GPT partition table to a file?
 
 To save partition data to a backup file called /root/sda_partition_table_12_30_2015, run:
-`# sgdisk --backup={/path/to/file} {/dev/device/here}
-# sgdisk --backup=/root/sda_partition_table_12_30_2015 /dev/sda`
+` sgdisk --backup={/path/to/file} {/dev/device/here}
+ sgdisk --backup=/root/sda_partition_table_12_30_2015 /dev/sda`
 How do I restore GPT partition table from a file?
 
 To restore the backup use:
-`# sgdisk --load-backup={/path/to/file} {/dev/device/here}`
-# sgdisk --load-backup=/media/usb/sda_partition_table_12_30_2015 /dev/sda`
+`sgdisk --load-backup={/path/to/file} {/dev/device/here}
+ sgdisk --load-backup=/media/usb/sda_partition_table_12_30_2015 /dev/sda`
 
 # THE END
