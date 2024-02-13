@@ -34,7 +34,7 @@ To save partition data to a backup file called /root/sda_partition_table_12_30_2
 
 `sgdisk --backup=/root/sda_partition_table_12_30_2015 /dev/sda`
 
-How do I restore GPT partition table from a file?
+How do I restore GPT from a file?
 To restore the backup use:
 `sgdisk --load-backup={/path/to/file} {/dev/device/here}`
 
