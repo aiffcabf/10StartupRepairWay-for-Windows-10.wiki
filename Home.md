@@ -21,7 +21,7 @@ Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite 
 
 `sfdisk --part-uuid /dev/sdb 3 <uuid>` //overwrites with ur new UUID (put in uuid) your old Windows that u want back
 
-Then GParted to delete sdb4 (your foo Windows)
+Then GParted to delete sdb4 (your foo Windows).
 
 # Problem 2
 ## Overwritten Guid Partition Table but symmetric backup GPT (Secondary GPT) ok
