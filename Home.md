@@ -15,7 +15,7 @@ Resize your ntfs Windows partition to free at least 10 GB and create a new ntfs 
 Now install a new Windows 10 to sdb4 and check if it can be booted after first configuration.
 
 ## sfdisk
-Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite that of sdb3.
+Back to Ubuntu live and use this command tool to get UUID of sdb3 and overwrite that of sdb4.
 
 `sfdisk --part-uuid /dev/sdb 3` //prints ur old UUID
 
