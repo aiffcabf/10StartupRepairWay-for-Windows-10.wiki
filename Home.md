@@ -15,11 +15,11 @@ Resize your ntfs Windows partition to free at least 10 GB and create a new ntfs 
 Now install a new Windows 10 to sdb4 and check if it can be booted after first configuration.
 
 ## sfdisk
-Back to Ubuntu live and use this command tool to get UUID of sdb3 and overwrite that of sdb4.
+Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite that of sdb3.
 
-`sfdisk --part-uuid /dev/sdb 3` //prints ur old UUID
+`sfdisk --part-uuid /dev/sdb 4` //prints ur new UUID
 
-`sfdisk --part-uuid /dev/sdb 4 <uuid>` //overwrites with ur old UUID (put in uuid)
+`sfdisk --part-uuid /dev/sdb 3 <uuid>` //overwrites with ur new UUID (put in uuid) your old Windows that u want back
 
 Then GParted to delete sdb4 (your foo Windows)
 
