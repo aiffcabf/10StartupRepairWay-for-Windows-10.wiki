@@ -16,9 +16,10 @@ Now install a new Windows 10 to sdb4 and check if it can be booted after first c
 
 ## sfdisk
 Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite that of sdb3.
+
 `sfdisk --part-uuid /dev/sdb 3` //prints ur old UUID
 
-`sfdisk --part-uuid /dev/sdb 4 <uuid>` //overwrites with ur old UUID (put in <uuid>)
+`sfdisk --part-uuid /dev/sdb 4 <uuid>` //overwrites with ur old UUID (put in uuid)
 
 Then GParted to delete sdb4 (your foo Windows)
 
