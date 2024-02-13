@@ -24,6 +24,8 @@ Back to Ubuntu live and use this command tool to get UUID of sdb4 and overwrite 
 Then GParted to delete sdb4 (your foo Windows).
 
 # Problem 2
+Once you booted into Ubuntu u are still not able to mount the "c:" partition and maybe u can-t access any partition of the Windows drive
+
 ## Overwritten Guid Partition Table but symmetric backup GPT (Secondary GPT) ok
 How do I backup /dev/sda GPT partition table to a file?
 
