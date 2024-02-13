@@ -26,7 +26,7 @@ Then GParted to delete sdb4 (your foo Windows).
 # Problem 2
 Once you booted into Ubuntu u are still not able to mount the "c:" partition and maybe u can-t access any partition of the Windows drive.
 
-## Overwritten Guid Partition Table but symmetric backup GPT (Secondary GPT) ok
+## Overwritten GUID Partition Table but symmetric backup GPT (Secondary GPT) ok
 How do I backup /dev/sda GPT partition table to a file?
 
 To save partition data to a backup file called /root/sda_partition_table_12_30_2015, run:
